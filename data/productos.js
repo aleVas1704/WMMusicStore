@@ -1,242 +1,130 @@
 export const productos = [
   {
     id: 1,
-    title: "Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",
-    price: 109.95,
-    description: "Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday",
-    category: "men's clothing",
-    image: "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
-    rating: {
-      rate: 3.9,
-      count: 120
-    }
+    title: "Guitarra eléctrica Stratocaster",
+    price: 1850,
+    description: "Guitarra eléctrica ideal para rock, blues y pop.",
+    category: "guitarras",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Fender_Highway_1_Stratocaster.jpg/330px-Fender_Highway_1_Stratocaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20120106215433"
   },
   {
     id: 2,
-    title: "Mens Casual Premium Slim Fit T-Shirts ",
-    price: 22.3,
-    description: "Slim-fitting style, contrast raglan long sleeve, three-button henley placket, light weight & soft fabric for breathable and comfortable wearing. And Solid stitched shirts with round neck made for durability and a great fit for casual fashion wear and diehard baseball fans. The Henley style round neckline includes a three-button placket.",
-    category: "men's clothing",
-    image: "https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png",
-    rating: {
-      rate: 4.1,
-      count: 259
-    }
+    title: "Guitarra acústica clásica",
+    price: 950,
+    description: "Guitarra acústica para principiantes y estudiantes de música.",
+    category: "guitarras",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/00_Walden_Acoustic_Guitar_D310e_01.jpg/500px-00_Walden_Acoustic_Guitar_D310e_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20230416075058"
   },
   {
     id: 3,
-    title: "Mens Cotton Jacket",
-    price: 55.99,
-    description: "great outerwear jackets for Spring/Autumn/Winter, suitable for many occasions, such as working, hiking, camping, mountain/rock climbing, cycling, traveling or other outdoors. Good gift choice for you or your family member. A warm hearted love to Father, husband or son in this thanksgiving or Christmas Day.",
-    category: "men's clothing",
-    image: "https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_t.png",
-    rating: {
-      rate: 4.7,
-      count: 500
-    }
+    title: "Bajo eléctrico 4 cuerdas",
+    price: 2100,
+    description: "Bajo eléctrico de 4 cuerdas con buen sonido para ensayos y presentaciones.",
+    category: "bajos",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Yamaha_electric_bass_guitar_RBX374.jpg/960px-Yamaha_electric_bass_guitar_RBX374.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
     id: 4,
-    title: "Mens Casual Slim Fit",
-    price: 15.99,
-    description: "The color could be slightly different between on the screen and in practice. / Please note that body builds vary by person, therefore, detailed size information should be reviewed below on the product description.",
-    category: "men's clothing",
-    image: "https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_t.png",
-    rating: {
-      rate: 2.1,
-      count: 430
-    }
+    title: "Amplificador guitarra 20W",
+    price: 780,
+    description: "Amplificador compacto para práctica en casa o ensayos pequeños.",
+    category: "amplificadores",
+    image: "https://upload.wikimedia.org/wikipedia/commons/1/1d/MarkIV-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20110509012025"
   },
   {
     id: 5,
-    title: "John Hardy Women's Legends Naga Gold & Silver Dragon Station Chain Bracelet",
-    price: 695,
-    description: "From our Legends Collection, the Naga was inspired by the mythical water dragon that protects the ocean's pearl. Wear facing inward to be bestowed with love and abundance, or outward for protection.",
-    category: "jewelery",
-    image: "https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_t.png",
-    rating: {
-      rate: 4.6,
-      count: 400
-    }
+    title: "Pedal de distorsión rock",
+    price: 420,
+    description: "Pedal de distorsión para sonidos pesados, solos y riffs de rock.",
+    category: "pedales",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Boss_DS-1_%2B_DS-1-4A.jpg/960px-Boss_DS-1_%2B_DS-1-4A.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20210314105853"
   },
   {
     id: 6,
-    title: "Solid Gold Petite Micropave ",
-    price: 168,
-    description: "Satisfaction Guaranteed. Return or exchange any order within 30 days.Designed and sold by Hafeez Center in the United States. Satisfaction Guaranteed. Return or exchange any order within 30 days.",
-    category: "jewelery",
-    image: "https://fakestoreapi.com/img/61sbMiUnoGL._AC_UL640_QL65_ML3_t.png",
-    rating: {
-      rate: 3.9,
-      count: 70
-    }
+    title: "Pedal delay digital",
+    price: 520,
+    description: "Pedal de delay para crear ecos y ambientes en guitarra eléctrica.",
+    category: "pedales",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Yamaha_P80_Digital_Piano_-_sustain_pedal.jpg/960px-Yamaha_P80_Digital_Piano_-_sustain_pedal.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20130310092901"
   },
   {
     id: 7,
-    title: "White Gold Plated Princess",
-    price: 9.99,
-    description: "Classic Created Wedding Engagement Solitaire Diamond Promise Ring for Her. Gifts to spoil your love more for Engagement, Wedding, Anniversary, Valentine's Day...",
-    category: "jewelery",
-    image: "https://fakestoreapi.com/img/71YAIFU48IL._AC_UL640_QL65_ML3_t.png",
-    rating: {
-      rate: 3,
-      count: 400
-    }
+    title: "Set de cuerdas para guitarra",
+    price: 65,
+    description: "Juego de cuerdas metálicas para guitarra acústica o eléctrica.",
+    category: "accesorios",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Cuerdas_de_colores.jpg/500px-Cuerdas_de_colores.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20210522225215"
   },
   {
     id: 8,
-    title: "Pierced Owl Rose Gold Plated Stainless Steel Double",
-    price: 10.99,
-    description: "Rose Gold Plated Double Flared Tunnel Plug Earrings. Made of 316L Stainless Steel",
-    category: "jewelery",
-    image: "https://fakestoreapi.com/img/51UDEzMJVpL._AC_UL640_QL65_ML3_t.png",
-    rating: {
-      rate: 1.9,
-      count: 100
-    }
+    title: "Pack de púas rock",
+    price: 25,
+    description: "Pack de púas de diferentes grosores para guitarra y bajo.",
+    category: "accesorios",
+    image: "https://upload.wikimedia.org/wikipedia/commons/f/f9/Guitar_picks-KayEss-1.jpeg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20171127092349"
   },
   {
     id: 9,
-    title: "WD 2TB Elements Portable External Hard Drive - USB 3.0 ",
-    price: 64,
-    description: "USB 3.0 and USB 2.0 Compatibility Fast data transfers Improve PC Performance High Capacity; Compatibility Formatted NTFS for Windows 10, Windows 8.1, Windows 7; Reformatting may be required for other operating systems; Compatibility may vary depending on user’s hardware configuration and operating system",
-    category: "electronics",
-    image: "https://fakestoreapi.com/img/61IBBVJvSDL._AC_SY879_t.png",
-    rating: {
-      rate: 3.3,
-      count: 203
-    }
+    title: "Micrófono dinámico vocal",
+    price: 390,
+    description: "Micrófono dinámico para voces, ensayos, podcasts y presentaciones.",
+    category: "microfonos",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Microfono_di_tipo_dinamico_-_Museo_scienza_tecnologia_Milano_09914.jpg/500px-Microfono_di_tipo_dinamico_-_Museo_scienza_tecnologia_Milano_09914.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20160521063705"
   },
   {
     id: 10,
-    title: "SanDisk SSD PLUS 1TB Internal SSD - SATA III 6 Gb/s",
-    price: 109,
-    description: "Easy upgrade for faster boot up, shutdown, application load and response (As compared to 5400 RPM SATA 2.5” hard drive; Based on published specifications and internal benchmarking tests using PCMark vantage scores) Boosts burst write performance, making it ideal for typical PC workloads The perfect balance of performance and reliability Read/write speeds of up to 535MB/s/450MB/s (Based on internal testing; Performance may vary depending upon drive capacity, host device, OS and application.)",
-    category: "electronics",
-    image: "https://fakestoreapi.com/img/61U7T1koQqL._AC_SX679_t.png",
-    rating: {
-      rate: 2.9,
-      count: 470
-    }
+    title: "Teclado musical 61 teclas",
+    price: 1450,
+    description: "Teclado musical para principiantes, clases y composición.",
+    category: "teclados",
+    image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Masterkeyboard.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20121227133706"
   },
   {
     id: 11,
-    title: "Silicon Power 256GB SSD 3D NAND A55 SLC Cache Performance Boost SATA III 2.5",
-    price: 109,
-    description: "3D NAND flash are applied to deliver high transfer speeds Remarkable transfer speeds that enable faster bootup and improved overall system performance. The advanced SLC Cache Technology allows performance boost and longer lifespan 7mm slim design suitable for Ultrabooks and Ultra-slim notebooks. Supports TRIM command, Garbage Collection technology, RAID, and ECC (Error Checking & Correction) to provide the optimized performance and enhanced reliability.",
-    category: "electronics",
-    image: "https://fakestoreapi.com/img/71kWymZ+c+L._AC_SX679_t.png",
-    rating: {
-      rate: 4.8,
-      count: 319
-    }
+    title: "Batería acústica completa",
+    price: 4200,
+    description: "Batería completa para práctica, estudio y presentaciones en vivo.",
+    category: "baterias",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Bateria.jpg/960px-Bateria.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20070225094850"
   },
   {
     id: 12,
-    title: "WD 4TB Gaming Drive Works with Playstation 4 Portable External Hard Drive",
-    price: 114,
-    description: "Expand your PS4 gaming experience, Play anywhere Fast and easy, setup Sleek design with high capacity, 3-year manufacturer's limited warranty",
-    category: "electronics",
-    image: "https://fakestoreapi.com/img/61mtL65D4cL._AC_SX679_t.png",
-    rating: {
-      rate: 4.8,
-      count: 400
-    }
+    title: "Afinador digital cromático",
+    price: 90,
+    description: "Afinador pequeño y práctico para guitarra, bajo, violín y ukelele.",
+    category: "accesorios",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Pedalboard_August_2014_%2814789497706%29.jpg/960px-Pedalboard_August_2014_%2814789497706%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20190820121100"
   },
   {
     id: 13,
-    title: "Acer SB220Q bi 21.5 inches Full HD (1920 x 1080) IPS Ultra-Thin",
-    price: 599,
-    description: "21. 5 inches Full HD (1920 x 1080) widescreen IPS display And Radeon free Sync technology. No compatibility for VESA Mount Refresh Rate: 75Hz - Using HDMI port Zero-frame design | ultra-thin | 4ms response time | IPS panel Aspect ratio - 16: 9. Color Supported - 16. 7 million colors. Brightness - 250 nit Tilt angle -5 degree to 15 degree. Horizontal viewing angle-178 degree. Vertical viewing angle-178 degree 75 hertz",
-    category: "electronics",
-    image: "https://fakestoreapi.com/img/81QpkIctqPL._AC_SX679_t.png",
-    rating: {
-      rate: 2.9,
-      count: 250
-    }
+    title: "Cable plug para instrumento",
+    price: 75,
+    description: "Cable plug resistente para guitarra, bajo, teclado o pedales.",
+    category: "accesorios",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Hand_wiring%2C_2014-05-30_%28by_Audiotecna%29.jpg/960px-Hand_wiring%2C_2014-05-30_%28by_Audiotecna%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20140602091331"
   },
   {
     id: 14,
-    title: "Samsung 49-Inch CHG90 144Hz Curved Gaming Monitor (LC49HG90DMNXZA) – Super Ultrawide Screen QLED ",
-    price: 999.99,
-    description: "49 INCH SUPER ULTRAWIDE 32:9 CURVED GAMING MONITOR with dual 27 inch screen side by side QUANTUM DOT (QLED) TECHNOLOGY, HDR support and factory calibration provides stunningly realistic and accurate color and contrast 144HZ HIGH REFRESH RATE and 1ms ultra fast response time work to eliminate motion blur, ghosting, and reduce input lag",
-    category: "electronics",
-    image: "https://fakestoreapi.com/img/81Zt42ioCgL._AC_SX679_t.png",
-    rating: {
-      rate: 2.2,
-      count: 140
-    }
+    title: "Soporte para guitarra",
+    price: 120,
+    description: "Soporte metálico plegable para guitarra eléctrica, acústica o bajo.",
+    category: "accesorios",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Newton_extraescolares_guitarra.jpg/960px-Newton_extraescolares_guitarra.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20210202114605"
   },
   {
     id: 15,
-    title: "BIYLACLESEN Women's 3-in-1 Snowboard Jacket Winter Coats",
-    price: 56.99,
-    description: "Note:The Jackets is US standard size, Please choose size as your usual wear Material: 100% Polyester; Detachable Liner Fabric: Warm Fleece. Detachable Functional Liner: Skin Friendly, Lightweigt and Warm.Stand Collar Liner jacket, keep you warm in cold weather. Zippered Pockets: 2 Zippered Hand Pockets, 2 Zippered Pockets on Chest (enough to keep cards or keys)and 1 Hidden Pocket Inside.Zippered Hand Pockets and Hidden Pocket keep your things secure. Humanized Design: Adjustable and Detachable Hood and Adjustable cuff to prevent the wind and water,for a comfortable fit. 3 in 1 Detachable Design provide more convenience, you can separate the coat and inner as needed, or wear it together. It is suitable for different season and help you adapt to different climates",
-    category: "women's clothing",
-    image: "https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_t.png",
-    rating: {
-      rate: 2.6,
-      count: 235
-    }
+    title: "Ukelele soprano",
+    price: 350,
+    description: "Ukelele soprano liviano, ideal para principiantes y canciones acústicas.",
+    category: "ukeleles",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Soprano_ukulele_from_China%2C_made_of_laminated_mahogany_wood.jpg/960px-Soprano_ukulele_from_China%2C_made_of_laminated_mahogany_wood.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20230206132833"
   },
   {
     id: 16,
-    title: "Lock and Love Women's Removable Hooded Faux Leather Moto Biker Jacket",
-    price: 29.95,
-    description: "100% POLYURETHANE(shell) 100% POLYESTER(lining) 75% POLYESTER 25% COTTON (SWEATER), Faux leather material for style and comfort / 2 pockets of front, 2-For-One Hooded denim style faux leather jacket, Button detail on waist / Detail stitching at sides, HAND WASH ONLY / DO NOT BLEACH / LINE DRY / DO NOT IRON",
-    category: "women's clothing",
-    image: "https://fakestoreapi.com/img/81XH0e8fefL._AC_UY879_t.png",
-    rating: {
-      rate: 2.9,
-      count: 340
-    }
-  },
-  {
-    id: 17,
-    title: "Rain Jacket Women Windbreaker Striped Climbing Raincoats",
-    price: 39.99,
-    description: "Lightweight perfet for trip or casual wear---Long sleeve with hooded, adjustable drawstring waist design. Button and zipper front closure raincoat, fully stripes Lined and The Raincoat has 2 side pockets are a good size to hold all kinds of things, it covers the hips, and the hood is generous but doesn't overdo it.Attached Cotton Lined Hood with Adjustable Drawstrings give it a real styled look.",
-    category: "women's clothing",
-    image: "https://fakestoreapi.com/img/71HblAHs5xL._AC_UY879_-2t.png",
-    rating: {
-      rate: 3.8,
-      count: 679
-    }
-  },
-  {
-    id: 18,
-    title: "MBJ Women's Solid Short Sleeve Boat Neck V ",
-    price: 9.85,
-    description: "95% RAYON 5% SPANDEX, Made in USA or Imported, Do Not Bleach, Lightweight fabric with great stretch for comfort, Ribbed on sleeves and neckline / Double stitching on bottom hem",
-    category: "women's clothing",
-    image: "https://fakestoreapi.com/img/71z3kpMAYsL._AC_UY879_t.png",
-    rating: {
-      rate: 4.7,
-      count: 130
-    }
-  },
-  {
-    id: 19,
-    title: "Opna Women's Short Sleeve Moisture",
-    price: 7.95,
-    description: "100% Polyester, Machine wash, 100% cationic polyester interlock, Machine Wash & Pre Shrunk for a Great Fit, Lightweight, roomy and highly breathable with moisture wicking fabric which helps to keep moisture away, Soft Lightweight Fabric with comfortable V-neck collar and a slimmer fit, delivers a sleek, more feminine silhouette and Added Comfort",
-    category: "women's clothing",
-    image: "https://fakestoreapi.com/img/51eg55uWmdL._AC_UX679_t.png",
-    rating: {
-      rate: 4.5,
-      count: 146
-    }
-  },
-  {
-    id: 20,
-    title: "DANVOUY Womens T Shirt Casual Cotton Short",
-    price: 12.99,
-    description: "95%Cotton,5%Spandex, Features: Casual, Short Sleeve, Letter Print,V-Neck,Fashion Tees, The fabric is soft and has some stretch., Occasion: Casual/Office/Beach/School/Home/Street. Season: Spring,Summer,Autumn,Winter.",
-    category: "women's clothing",
-    image: "https://fakestoreapi.com/img/61pHAEJ4NML._AC_UX679_t.png",
-    rating: {
-      rate: 3.6,
-      count: 145
-    }
+    title: "Amplificador para bajo 30W",
+    price: 980,
+    description: "Amplificador para bajo con buen rango de graves para práctica y ensayo.",
+    category: "amplificadores",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/H-H_Electronics_TPA50_Professional_Power_Amplifier_-_front_panel.jpg/960px-H-H_Electronics_TPA50_Professional_Power_Amplifier_-_front_panel.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20091113070529"
   }
-]
+];

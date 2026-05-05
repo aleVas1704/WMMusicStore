@@ -100,7 +100,7 @@ const renderCarrito = () => {
     const totalElement = document.getElementById('totalCarrito')
     const cantidadElement = document.getElementById('cantidadCarrito')
    if (carrito.length === 0) {
-        contenedor.innerHTML = `<p class="text-gray-500">El carrito esta vacio</p>`
+       contenedor.innerHTML = `<p class="text-white mt-4">El carrito esta vacio</p>`
         totalElement.textContent = "$0.00"
         cantidadElement.textContent = "0"
         return
@@ -109,9 +109,9 @@ const renderCarrito = () => {
         return `
         <div class="flex flex-col gap-2 border-b  pb-3 mb-3">
             <img src="${item.image}" alt="${item.title}" class="w-16 h-16 object-contain">
-            <h4 class="font-semibold">${item.title}</h4>
-            <p class="text-sm text-gray-600">Precio: $${item.price}</p>        
-            <p class="text-sm text-gray-600">Cantidad ${item.cantidad}</p>
+           <h4 class="font-semibold text-white">${item.title}</h4>
+            <p class="text-sm text-white">Precio: Bs. ${item.price}</p>        
+            <p class="text-sm text-white">Cantidad: ${item.cantidad}</p>
             <div class = "flex gap-2">
                 <button class = "btn-sumar bg-green-600 text-white px-3 py-1 rounded"  data-id="${item.id}">+</button>
                 <button class = "btn-restar bg-yellow-500 text-white px-3 py-1 rounded" data-id="${item.id}">-</button>
@@ -124,7 +124,7 @@ const renderCarrito = () => {
    const total = carrito.reduce((acc,item)=> acc + item.price * item.cantidad ,0)
    const cantidadTotal = carrito.reduce((acc,item)=> acc + item.cantidad ,0)
 
-   totalElement.textContent =`${total.toFixed(2)}`
+   totalElement.textContent = `Bs. ${total.toFixed(2)}`
    cantidadElement.textContent =`${cantidadTotal}`
    localStorage.setItem('carrito',JSON.stringify(carrito))
    activarEventosCarrito()
